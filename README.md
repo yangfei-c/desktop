@@ -2,7 +2,7 @@
 
 飞羽是 Windows 上常驻置顶的 AI 提问条。使用软件或浏览网页时，可以直接提问、粘贴图片或截取当前窗口。
 
-[下载 Windows x64 便携版](https://github.com/yangfei-c/feiyu-desktop/releases/latest)。下载后双击运行。
+[下载 Windows x64 便携版](https://github.com/yangfei-c/desktop/releases/latest)。下载后双击运行。
 
 ## 实际界面
 
